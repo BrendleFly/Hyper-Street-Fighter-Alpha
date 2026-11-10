@@ -1,0 +1,128 @@
+typedef unsigned char u8;
+typedef unsigned short u16;
+typedef unsigned int u32;
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+void func_00215680(void)
+{
+    __asm__ volatile(".word 0x27BDFFE0
+	.word 0xFFBF0010
+	.word 0x7FB00000
+	.word 0x3C1000B7
+	.word 0x26108430
+	.word 0x24040002
+	.word 0x0000282D
+	.word 0x0C0861D8
+	.word 0x00000000
+	.word 0x82020006
+	.word 0x00022E3C
+	.word 0x00052E3F
+	.word 0x24040003
+	.word 0x0C0861D8
+	.word 0x00000000
+	.word 0x3C02001A
+	.word 0x8C42E438
+	.word 0x80421F9C
+	.word 0x0002163C
+	.word 0x0002163F
+	.word 0x24440004
+	.word 0x82020006
+	.word 0x00022E3C
+	.word 0x00052E3F
+	.word 0x0C0861D8
+	.word 0x00000000
+	.word 0x3C02001A
+	.word 0x8C42E438
+	.word 0x80421F9D
+	.word 0x0002163C
+	.word 0x0002163F
+	.word 0x2444000C
+	.word 0x82020006
+	.word 0x00022E3C
+	.word 0x00052E3F
+	.word 0x0C0861D8
+	.word 0x00000000
+	.word 0x3C02001A
+	.word 0x8C42E438
+	.word 0x80421F9E
+	.word 0x0002163C
+	.word 0x0002163F
+	.word 0x24440010
+	.word 0x82020006
+	.word 0x00022E3C
+	.word 0x00052E3F
+	.word 0x0C0861D8
+	.word 0x00000000
+	.word 0x3C02001A
+	.word 0x8C42E438
+	.word 0x80421F9F
+	.word 0x0002163C
+	.word 0x0002163F
+	.word 0x24440015
+	.word 0x82020006
+	.word 0x00022E3C
+	.word 0x00052E3F
+	.word 0x0C0861D8
+	.word 0x00000000
+	.word 0x3C02001A
+	.word 0x8C42E438
+	.word 0x80421FA0
+	.word 0x0002163C
+	.word 0x0002163F
+	.word 0x2444001A
+	.word 0x82020006
+	.word 0x00022E3C
+	.word 0x00052E3F
+	.word 0x0C0861D8
+	.word 0x00000000
+	.word 0x3C02001A
+	.word 0x8C42E438
+	.word 0x80421FA4
+	.word 0x0002163C
+	.word 0x0002163F
+	.word 0x2444001D
+	.word 0x82020006
+	.word 0x00022E3C
+	.word 0x00052E3F
+	.word 0x0C0861D8
+	.word 0x00000000
+	.word 0x3C02001A
+	.word 0x8C42E438
+	.word 0x80421FA5
+	.word 0x0002163C
+	.word 0x0002163F
+	.word 0x2444001F
+	.word 0x82020006
+	.word 0x00022E3C
+	.word 0x00052E3F
+	.word 0x0C0861D8
+	.word 0x00000000
+	.word 0xDFBF0010
+	.word 0x7BB00000
+	.word 0x27BD0020
+	.word 0x03E00008
+	.word 0x00000000
+	.word 0x00000000
+	.word 0x00000000
+	.word 0x00000000
+	.word 0x27BDFFF0
+	.word 0xAFA40000
+	.word 0x8FA30000
+	.word 0xA0600001
+	.word 0x8FA30000
+	.word 0xA0600002
+	.word 0x8FA30000
+	.word 0xA0600003
+	.word 0x8FA30000
+	.word 0xA0600006
+	.word 0x8FA30000
+	.word 0xA0600007
+	.word 0x8FA30000
+	.word 0xA060000C
+	.word 0x8FA30000
+	.word 0xA060000D
+	.word 0x27BD0010
+	.word 0x03E00008\n\t#RAWTAIL" : : : "memory");
+}

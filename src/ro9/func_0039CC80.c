@@ -1,0 +1,134 @@
+typedef unsigned char u8;
+typedef unsigned short u16;
+typedef unsigned int u32;
+typedef signed char s8;
+typedef signed short s16;
+typedef signed int s32;
+
+void func_0039CC80(void)
+{
+    __asm__ volatile(".word 0x27BDFFB0
+	.word 0x7FB40040
+	.word 0x7FB30030
+	.word 0x7FB20020
+	.word 0x7FB10010
+	.word 0x7FB00000
+	.word 0x3C037000
+	.word 0x8C631118
+	.word 0x8C640010
+	.word 0x3C037000
+	.word 0xAC641124
+	.word 0x3C037000
+	.word 0x8C631118
+	.word 0x8C640040
+	.word 0x3C037000
+	.word 0xAC641128
+	.word 0x3C037000
+	.word 0x8C631118
+	.word 0x8C640014
+	.word 0x3C037000
+	.word 0xAC64112C
+	.word 0x3C037000
+	.word 0x8C631118
+	.word 0x8C640044
+	.word 0x3C037000
+	.word 0xAC641130
+	.word 0x3C037000
+	.word 0x8C641124
+	.word 0x3C037000
+	.word 0x8C631128
+	.word 0x00832021
+	.word 0x3C037000
+	.word 0xAC641124
+	.word 0x3C037000
+	.word 0x8C651118
+	.word 0x3C037000
+	.word 0x8C641128
+	.word 0x8CA30048
+	.word 0x00832021
+	.word 0x3C037000
+	.word 0xAC641128
+	.word 0x3C037000
+	.word 0x8C64112C
+	.word 0x3C037000
+	.word 0x8C631130
+	.word 0x00832021
+	.word 0x3C037000
+	.word 0xAC64112C
+	.word 0x3C037000
+	.word 0x8C651118
+	.word 0x3C037000
+	.word 0x8C641130
+	.word 0x8CA3004C
+	.word 0x00832021
+	.word 0x3C037000
+	.word 0xAC641130
+	.word 0x3C037000
+	.word 0x8C631118
+	.word 0x84630064
+	.word 0x0003943C
+	.word 0x0012943F
+	.word 0x3C037000
+	.word 0x8463112C
+	.word 0x00038C3C
+	.word 0x00118C3F
+	.word 0x02321823
+	.word 0x3070FFFF
+	.word 0x02201827
+	.word 0x02432024
+	.word 0x02201827
+	.word 0x02031824
+	.word 0x00832025
+	.word 0x02501824
+	.word 0x00641825
+	.word 0x30738000
+	.word 0x02002027
+	.word 0x02401827
+	.word 0x00711824
+	.word 0x00832024
+	.word 0x02201827
+	.word 0x02431824
+	.word 0x02031824
+	.word 0x00831825
+	.word 0x30748000
+	.word 0x12600007
+	.word 0x00000000
+	.word 0x2404FFFF
+	.word 0x3C037000
+	.word 0xAC641158
+	.word 0x10000004
+	.word 0x00000000
+	.word 0x00000000
+	.word 0x3C037000
+	.word 0xAC601158
+	.word 0x00101C3C
+	.word 0x00031C3F
+	.word 0x0003243C
+	.word 0x0004243F
+	.word 0x3C037000
+	.word 0xAC641150
+	.word 0x12800007
+	.word 0x00000000
+	.word 0x3C037000
+	.word 0x8C631150
+	.word 0x00032023
+	.word 0x3C037000
+	.word 0xAC641150
+	.word 0x00000000
+	.word 0x3C037000
+	.word 0x8C631150
+	.word 0x0461FFAB
+	.word 0x00000000
+	.word 0x3C037000
+	.word 0x8C641124
+	.word 0x3C037000
+	.word 0x8C631118
+	.word 0xAC6401FC
+	.word 0x7BB40040
+	.word 0x7BB30030
+	.word 0x7BB20020
+	.word 0x7BB10010
+	.word 0x7BB00000
+	.word 0x27BD0050
+	.word 0x03E00008\n\t#RAWTAIL" : : : "memory");
+}
