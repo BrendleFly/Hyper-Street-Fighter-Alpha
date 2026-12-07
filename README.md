@@ -1,26 +1,37 @@
-# Hyper Street Fighter Zero Gold
+# Hyper Street Fighter Alpha: a native PC port
 
-Reverse-engineering the hidden game **Hyper Street Fighter Zero** that ships inside the PlayStation 2 disc *Street Fighter Zero: Fighter's Generation* (Japan). I might stop there, since I'm pretty sure there's already better ways to play the rest of the games that are in this compilation. Just for fun, I've added 'Gold' to my version, since it's tradition to have confusing names when it comes to Street Fighter.
+The PS2 game *Street Fighter Alpha Anthology*'s Hyper Street Fighter Alpha, rebuilt as a natively
+compiled PC game: it runs without an emulator, plays with a pad, and produces the game's own music
+and sound effects.
 
-## What's in here
+## What is here
 
-| Folder | Description |
-|---|---|
-| `src/ro9/` | The game's logic, rewritten in C. One file per function |
-| `tools/roundtrip/` | The tooling that compiles the C, links a full game image, and proves it byte-identical |
+This page describes the port and how it is built. It holds no source code and no game data: the
+game's data must come from your own copy of the disc (the PS2 *Street Fighter Alpha Anthology*,
+USA version), as the build tools require.
 
-## Information
+The port is built from the public [cps2recomp](https://github.com/tmcleroy/cps2recomp) project, with
+the HSFA game added to it, and it recompiles the 68000 program that
+[Rickow's HSFA](https://github.com/Rickow/HSFA) builds from the disc. Neither of those two, nor this
+repo's source, is in this repository.
 
-- As far as I know, Hyper Street Fighter Zero has only ever been released in the compilation called *Street Fighter Zero: Fighter's Generation*. It can be played on a PS2 emulator, but I figured it might be interesting to build a native PC version.
-  
-- If I can get it working, I'll later look into adding a way to play it online against other people.
+## Status (2026-12-07)
 
-## Status & roadmap
+The game plays, and the scripted sweeps are all against the arcade board's own behaviour, checked
+frame by frame with a cycle-exact emulator of the same board (FBNeo's core) on our own data:
 
-Done so far: **all 10,014 functions** of the game — every one rewritten, and the complete game proven byte-identical to the original disc image (zero differing bytes, verified by the tooling in `tools/roundtrip/`).
+- VERSUS 2P and VERSUS 1P, each through select, version, mode selection, handicap, the match itself
+  (KO, ROUND 2, FINISH/PERFECT) and back to select.
+- Eight other character matchups draw the same characters and the same stages.
+- MENU EXIT returns to the mode menu, where the cursor lands on OPTION (the game's own design).
+- The pictures are the reference core's: 0.00% of pixels on the comparisons that were run.
 
-Current work: the hardware-abstraction layer to run it natively on a PC. The recompiled code already boots the disc's loader natively on Windows and gets through the console's low-level startup handshake, but the game itself doesn't run yet — module loading, threads and graphics come next. Testing on only Windows 11 for now, but I want to look into Linux later (especially Batocera).
+Still not done: the in-game menu's extra features, some of the cast, two players feeding controls,
+the music check by ear, and the state hooks for the Soggy Pigeon app that this page exists to serve.
+The characters of the first and second games have their sounds replayed on a second sound chip;
+they are wired and verified in the engine, and listening for them is the last sound to check.
 
 ## Legal note
 
-This repository contains **no game code, art, music, or data** from the original disc — only newly written C code and tools. To build or use it, you must own the original game disc and extract the data from it yourself. If I have time later, I'll explain how to do this, or link to a guide.
+No game code, art, music or data from the original disc is here, and none is added by this page.
+To build or use the port you must own the original disc and extract the data from it yourself.
