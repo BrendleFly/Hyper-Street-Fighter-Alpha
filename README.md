@@ -15,21 +15,26 @@ the HSFA game added to it, and it recompiles the 68000 program that
 [Rickow's HSFA](https://github.com/Rickow/HSFA) builds from the disc. Neither of those two, nor this
 repo's source, is in this repository.
 
-## Status (2026-12-07)
+## Status (2026-12-15)
 
-The game plays, and the scripted sweeps are all against the arcade board's own behaviour, checked
-frame by frame with a cycle-exact emulator of the same board (FBNeo's core) on our own data:
+The game plays offline on Windows and Linux (via the
+[Soggy Pigeon](https://github.com/BrendleFly/Soggy-Pigeon) app, which finds and launches it), and
+the scripted sweeps are all against the arcade board's own behaviour, checked frame by frame with a
+cycle-exact emulator of the same board (FBNeo's core) on our own data:
 
+- Training mode plays with a pad: sound effects, a full match, characters drawn correctly.
 - VERSUS 2P and VERSUS 1P, each through select, version, mode selection, handicap, the match itself
   (KO, ROUND 2, FINISH/PERFECT) and back to select.
 - Eight other character matchups draw the same characters and the same stages.
 - MENU EXIT returns to the mode menu, where the cursor lands on OPTION (the game's own design).
 - The pictures are the reference core's: 0.00% of pixels on the comparisons that were run.
+- Rollback integrity is proven offline: a run with late, guessed inputs hashes frame-for-frame
+  identical to a run with all inputs on time, and deterministic states round-trip bit-for-bit.
 
-Still not done: the in-game menu's extra features, some of the cast, two players feeding controls,
-the music check by ear, and the state hooks for the Soggy Pigeon app that this page exists to serve.
-The characters of the first and second games have their sounds replayed on a second sound chip;
-they are wired and verified in the engine, and listening for them is the last sound to check.
+Still not done: the in-game menu's extra features, some of the cast, the music check by ear, and
+online play (the rollback state hooks for the Soggy Pigeon app are in progress). The characters of
+the first and second games have their sounds replayed on a second sound chip; they are wired and
+verified in the engine, and listening for them is the last sound to check.
 
 ## Legal note
 
