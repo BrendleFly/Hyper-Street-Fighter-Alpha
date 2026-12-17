@@ -35,11 +35,11 @@ cycle-exact emulator of the same board (FBNeo's core) on our own data:
   port's own quit. (OPTION asks the engine for its screen the same way and still just returns to
   the menu, as it always did here.)
 - The pictures are the reference core's: 0.00% of pixels on the comparisons that were run.
-- The music handoff out of the character select is fixed: the game fades the select tune out over
-  5.4 seconds, which on the PS2 the coming fight's disc loading consumed before the fight appeared;
-  this port has no loading, so the tune was still fading into the round's introduction and the stage
-  tune seemed to start late. The select tune's fade-out ends inside a second now, and the stage
-  tune plays from the fight's own moment (the game starts it at "FIGHT!").
+- The music handoff out of the character select is fixed: the game kept the select tune at full
+  strength on through the versus card and the fight's version card, fading it only just before
+  "FIGHT!" — some ten seconds past the player's last choice on our fast, load-free transition, then
+  a stretch of silence before the stage tune. Now the tune begins fading when the choosing ends (the
+  versus card coming up) and declines continuously into the stage tune's own entry at "FIGHT!".
 - Rollback integrity is proven offline: a run with late, guessed inputs hashes frame-for-frame
   identical to a run with all inputs on time, and deterministic states round-trip bit-for-bit.
 
